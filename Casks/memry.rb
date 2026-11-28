@@ -1,9 +1,9 @@
 cask "memry" do
   arch arm: "arm64", intel: "x64"
 
-  version "2026-11-26,2026.1126.1"
-  sha256 arm:   "4c963d0048caef0da966b74bf88b9c695704ef154504d89b5ee0984504235bd8",
-         intel: "34dad8f920023580ad70bf37b9da1d33fbe8ca9e8fdfffef6317d91055a91f1e"
+  version "2026-11-29,2026.1129.1"
+  sha256 arm:   "ab1c69b2b80205526e92b2cb039e6ab7c84d289f82b917afba2aa0b54454ff34",
+         intel: "7042a5beb5bf45498491281276b91bb7f4c830276e4db8161502f234c1d53007"
 
   url "https://github.com/memrynote/memry/releases/download/v#{version.csv.first}/MemryNote-#{version.csv.second}-#{arch}.dmg",
       verified: "github.com/memrynote/memry/"
